@@ -4,7 +4,6 @@ import Header from '../common/Header'
 export default function Cart() {
   return (
     <>
-    <Header/>
     <div className='text-center font-bold text-3xl'>
         Cart Page
         </div>

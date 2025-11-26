@@ -11,7 +11,6 @@ let [password,setPassword]=useState(false)
 
   return (
     <div>
-      <Header />
       <div className="container mx-auto p-8 flex">
         <div className="max-w-md w-full mx-auto">
           <h1 className="text-4xl text-center mb-12 font-thin">Company</h1>
@@ -51,7 +50,8 @@ let [password,setPassword]=useState(false)
                     name="password"
                     className="block w-full p-3 rounded bg-gray-200 border border-transparent focus:outline-none"
                   />
-                  {/* button jab vi notmal button hota hai to o form ko submit nhi karta hai  */}
+                  {/* button jab vi notmal button hota hai to o form ko submit nhi karta hai  
+                  boolean value ko reverse sent karna tha esliye not laga diya*/}
                   <button onClick={()=>setPassword(!password)} type="button" className="absolute right-[-20px] bottom-[15px]">
                    {
                      password ? <FaRegEyeSlash />:<IoEyeSharp />
